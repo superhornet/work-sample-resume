@@ -1,0 +1,176 @@
+figure.resources-banner {
+    position: relative;
+    background: #000 url("assets/images/pages/resources/articles/resources-figure-image1.png") no-repeat;
+    background-position-x: -200px;
+    background-size: cover;
+    width: 1170px;
+    height: 300px;
+    overflow: hidden;
+
+    .subimage {
+        position: absolute;
+        width: 1170px;
+        height: 300px;
+        left: 460px;
+        clip-path: polygon(0% 100%, 300px 0%, 100% 0%, 100% 100%);
+        background: url("assets/images/pages/resources/articles/articles-figure-image2.png") top left no-repeat;
+
+        .overlay {
+            width: 100%;
+            height: 100%;
+            background-color: #0061ae;
+            opacity: 0.75;
+        }
+    }
+
+    figcaption {
+        h5 {
+            font-style: italic;
+            position: relative;
+            top: 75px;
+            color: white;
+            background-color: red;
+            font-weight: bold;
+            text-transform: uppercase;
+            width: 555px;
+            height: 65px;
+            font-size: 50px;
+            line-height: 65px;
+            padding: 0 65px;
+            clip-path: polygon(0% 100%, 65px 0%, 100% 0%, calc(100% - 65px) 100%);
+        }
+
+        h6 {
+            font-style: italic;
+            position: absolute;
+            color: black;
+            height: 65px;
+            width: 625px;
+            background-color: white;
+            top: 140px;
+            right: 0;
+            line-height: 30px;
+            font-size: 30px;
+            text-transform: uppercase;
+            padding: 4px 65px;
+            clip-path: polygon(0 100%, 65px 0px, 100% 0px, 100% 100%);
+
+            small {
+                font-weight: 100;
+                color: black;
+            }
+        }
+    }
+}
+
+figure.articles-banner {
+    position: relative;
+    background: #000 url("assets/images/pages/resources/articles/articles-figure-image1.png") no-repeat;
+    background-position-x: -200px;
+    background-size: cover;
+    width: 1170px;
+    height: 300px;
+    overflow: hidden;
+
+    .subimage {
+        position: absolute;
+        width: 1170px;
+        height: 300px;
+        left: 460px;
+        clip-path: polygon(0% 100%, 300px 0%, 100% 0%, 100% 100%);
+        background: url("assets/images/pages/resources/articles/articles-figure-image2.png") top left no-repeat;
+
+        .overlay {
+            width: 100%;
+            height: 100%;
+            background-color: #0061ae;
+            opacity: 0.75;
+        }
+    }
+
+    figcaption {
+        h5 {
+            font-style: italic;
+            position: relative;
+            top: 75px;
+            color: white;
+            background-color: red;
+            font-weight: bold;
+            text-transform: uppercase;
+            width: 555px;
+            height: 65px;
+            font-size: 50px;
+            line-height: 65px;
+            padding: 0 65px;
+            clip-path: polygon(0% 100%, 65px 0%, 100% 0%, calc(100% - 65px) 100%);
+        }
+
+        h6 {
+            font-style: italic;
+            position: absolute;
+            color: black;
+            height: 65px;
+            width: 625px;
+            background-color: white;
+            top: 140px;
+            right: 0;
+            line-height: 30px;
+            font-size: 30px;
+            text-transform: uppercase;
+            padding: 4px 65px;
+            clip-path: polygon(0 100%, 65px 0px, 100% 0px, 100% 100%);
+
+            small {
+                font-weight: 100;
+                color: black;
+            }
+        }
+    }
+}
+
+.sub_pages {
+    margin: 0;
+    padding: 0;
+
+    li {
+        display: block;
+        width: calc(33.3% - 20px);
+        float: left;
+        height: 390px;
+        background-color: #0061ae;
+        position: relative;
+        margin: 0 30px 30px 0;
+
+        &:nth-of-type(3) {
+            margin-right: 0;
+        }
+
+        a {
+            color: black;
+            text-decoration: none;
+            padding: 20px;
+            background-color: lightgray;
+            display: block;
+            position: absolute;
+            height: 165px;
+            bottom: 0px;
+            overflow: hidden;
+            width: 100%;
+            box-sizing: border-box;
+
+            &:after {
+                content: "see more";
+                box-sizing: border-box;
+                color: #0061ae;
+                text-transform: uppercase;
+                border: 1px solid #0061ae;
+                padding: 5px 20px;
+                position: absolute;
+                bottom: 20px;
+                width: 140px;
+                left: 115px;
+                margin: 0 auto;
+            }
+        }
+    }
+}

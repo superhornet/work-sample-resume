@@ -1,0 +1,161 @@
+html
+  head
+    title Caleb King—Developer/Designer
+    meta(charset='UTF-8' )
+    meta( name='viewport', content='width=device-width, initial-scale=1.0' )
+    link( href='css/webfonts.css', rel='stylesheet', type='text/css')
+    link( href='css/style.css', rel='stylesheet', type='text/css' )
+    link( href='css/grid_flow.css', rel='stylesheet', type='text/css')
+    script(type='javascript', src='js/0-antipollution.js')
+    script(type='javascript', src='js/1-scrollbarhandler.js')
+    script(type='javascript', src='js/hideaddressbar.js')
+  body(lang='en')
+    div.loading
+      h3 loading
+      p 0%
+    div#root
+      #container-nav
+        section#nav
+          h3 Caleb King
+      #container-header
+        header#masthead
+          h1 Hi, I'm Caleb
+          h2 A South Florida-based creator with a talent for coding, typography, art, and data.
+      #container-content
+        article#content
+          section#portfolio.group
+            header
+              h3 My Portfolio
+              p I have been working on some of these things lately.
+            article
+              h4 Orion by Devana, My thesis
+              figure
+                img(src="i/devana-project.png")
+            article
+              h4 Jacksonville MoSH concept
+              figure
+                img(src="i/jaxmosh-project.png")
+            article
+              h4 Design concept=Storey
+              figure
+                img(src="i/storey-project.png")
+            article
+              h4 Creating study materials
+              figure
+                img(src="i/quiz-project.png")
+            article
+              h4 Random color palettes
+              figure
+                img(src="i/palette-project.png")
+            article
+              h4 Novaville typeface
+              figure
+                img(src="i/specimens.png")
+            header
+              h3 Recent Work
+              p I have worked on some of these projects in my career, recently.
+            article
+              h4 sumitomo.com spec prototype
+              figure
+                img(src="i/sumitomo-project.png")
+            article
+              h4 tirekingdomexpress.com
+              figure
+                img(src="i/tke-project.png")
+            article
+              h4 carrolltire.com
+              figure
+                img(src="i/carroll-project.png")
+            article
+              h4 HTML5 Video sans-plugin
+              figure
+                img(src="i/think-green-project.png")
+            article
+              h4 Winter-Spring animation
+              figure
+                img(src="i/springtime-project.png")
+            article
+              h4 Bright Signs digital board
+              figure
+                img(src="i/brightsign-project.png")
+          section#resume.group
+            header
+              h3 My Resume
+              p Current/Previous positions and skill set
+            article
+              .box
+                h4 Currently
+                h5 Programmer
+                h6 Devana
+                p Node/NGINX/Databases
+            article
+              .box
+                h4 Previously
+                h5 Developer/Designer
+                h6 Steeda Autosports
+                p PHP/HTML/JavaScript/Photographer
+            article
+              .box
+                h4 Previously
+                h5 Student, Full-time
+                h6 Lynn University
+                p M.F.A. in Graphic / Web Design
+            article
+              .box
+                h4 Previously
+                h5 Senior Software Architect
+                h6 Gehring Group
+                p Full-stack Developer
+            article
+              .box
+                h4 Previously
+                h5 Front-end Developer
+                h6 TBC Corporation
+                p Full-stack Developer
+            article
+              .box
+                h4 Previously
+                h5 UI Developer
+                h6 Citrix Systems
+                p Software billing service UI.
+            article
+              .box
+                h4 Previously
+                h5 Database Administrator/Developer
+                h6 Law Office of Elizabeth R. Wellborn
+                p PHP Developer and MSSQL Administrator.
+            article
+              .box
+                h4 Previously
+                h5 Java Production Support Engineer
+                h6 Motionpoint Corporation
+                p Maintained alternate-language websites and back end translation as well as functionality for various clients.
+            article
+              .box
+                h4 Previously
+                h5 Sailor
+                h6 United States Navy
+                p Aviation Electronics Technician 2nd Class, based at Naval Air Station Jacksonville. Repaired communications, navigation, instrumentation, and armament electronics.
+            article#skills
+              h4 Skills
+              ul
+                li Object-oriented Design and Development
+                li Responsive Web Design
+                li Workflow implementation
+                li MS SQL Server, MySQL, SQLite databases
+                li HTML5, CSS & JavaScript
+                li CSS Frameworks like Bootstrap & jQuery UI
+                li Javascript Frameworks Angular2, Vue2.0, Dojo, React, Node
+                li Javascript Libraries jQuery, Underscore, Backbone
+                li C/C++, Java, C#, R, Ruby, Perl, Python, Typescript
+            footer
+              p
+                For a full work history, have a look at my
+                a(href="docs/resume.pdf") Resume Handout
+                |&nbsp;or&nbsp;
+                a(href="https=/www.linkedin.com/kingcalebi") LinkedIn Profile
+        #container-footer
+          footer#colophon
+            p &copy; #{new Date().getUTCFullYear()} Caleb King. All rights reserved.
+            p Fill out a form here to get in touch.
+    script(type='module', src='js/index.js')
